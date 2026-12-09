@@ -49,3 +49,9 @@ Pushing a tag makes that version visible to SPM immediately; the tag-triggered C
 After the first hosted run succeeds, configure branch protection to require `Swift Lint`, the four build checks, and `iOS Tests` before merging. Repository protection settings are managed separately from these workflow files.
 
 The SwiftUI sample is also built for each device/simulator and Debug/Release combination. The test job runs the sample's integration tests and uploads its result bundle alongside the package test results.
+
+## Scoped beta releases
+
+A beta may ship a documented subset of products while full-parity and device-validation work remains open. Excluded products must not be exposed by the beta manifest. Release notes must identify unverified behavior and compatibility limits.
+
+Validate the exact release-branch commit through CI before tagging it. Confirm the project license, attribution, clean consumer build, and release notes, then create the prerelease tag and verify its CI run before publishing the GitHub prerelease. A release-branch beta does not merge pending feature work into `main`.
