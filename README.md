@@ -45,3 +45,7 @@ Open `Package.swift` in Xcode to work on the library. Run `swift test` for host 
 - [CI and release process](docs/continuous-integration.md)
 - [Test strategy](Tests/README.md)
 - [Implementation plan](docs/implementation-plan.md)
+
+## License
+
+Licensed under [Apache 2.0](LICENSE). Third-party components retain their respective licenses; see [third-party notices](THIRD_PARTY_NOTICES.md).
